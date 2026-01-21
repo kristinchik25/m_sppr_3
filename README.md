@@ -41,6 +41,8 @@
 
 ### Регистр сведений
 <img width="426" height="81" alt="image" src="https://github.com/user-attachments/assets/c853f541-35c0-4ef0-a489-c96174097c7a" />
+
+
 Для каждого объекта метаданных были заполнены все необходимые данные, однако здесь это будет выглядеть слишком громоздко, поэтому я продемонстрирую заполнение двух объектов
 
 
@@ -51,9 +53,6 @@
 Реквизитный состав:
 <img width="2187" height="459" alt="image" src="https://github.com/user-attachments/assets/0378044a-1ef7-4cf1-9e71-47eeebf29de2" />
 
-
-### Для всех объектов были расписаны реквизиты в следующем виде
-<img width="1621" height="670" alt="image" src="https://github.com/user-attachments/assets/a72b8a85-c1a2-43cc-a96e-0e113feddd8d" />
 
 ## Пример заполнения документа "Заказ клиента"
 <img width="1817" height="659" alt="image" src="https://github.com/user-attachments/assets/2463c08f-0e02-44d3-87ad-ca0a55a584e1" />
